@@ -1,0 +1,8 @@
+Trailer_ID,Location,Status,Arrival_Time,Company,Cargo_Type,Priority
+T-505,Dock-4,Loading,09:15 AM,Logistics-X,Electronic Goods,High
+T-707,Gate-2,Waiting,10:30 AM,Railway-Trans,Steel Coils,Medium
+T-99,Workshop,Repairing,08:00 AM,Bukkan-Logistics,Spare Parts,Low
+T-202,Bay-12,Unloading,11:00 AM,India-Freight,Automobiles,High
+T-101,Parking,Idle,07:30 AM,Global-Cargo,Empty,Low
+T-888,Gate-1,Security-Check,11:45 AM,Express-Way,Chemicals,Critical
+T-44,Dock-1,Ready-to-Depart,06:45 AM,North-Rail,Food Grains,Medium
